@@ -338,5 +338,7 @@ Actual water safety must be assessed through appropriate certified laboratory te
 ---
 
 **Project:** Water Quality Prediction and Analysis 
+
 **Program:** VOIS AICTE Batch 2 (2026–2027)
+
 **Project Type:** Major Project
